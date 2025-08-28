@@ -67,6 +67,7 @@ Ya con los parámetros definidos podemos empezar a crear los recursos que nuestr
 }
 ```
 
+> [!NOTE]
 >💡 De aquí en adelante, todo lo que se declare va a estar dentro de “Resources”
 
 
